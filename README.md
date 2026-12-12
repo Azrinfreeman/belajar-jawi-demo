@@ -6,3 +6,8 @@ This is a portfolio demo. It runs fully offline: profiles, scores and the rankin
 
 ## Open it
 Use Unity 6000.6.7f1, then open `Assets/Scenes/SplashScreen/SplashScreen.unity`.
+
+## Play in your browser
+https://azrinfreeman.github.io/belajar-jawi-demo/
+
+The WebGL build runs offline and saves progress in the browser. The first load is slower than usual because the browser decompresses the game data.
