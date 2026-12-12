@@ -1,0 +1,29 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class ObjectController : MonoBehaviour
+{
+    public void DisableObject()
+    {
+        transform.gameObject.SetActive(false);
+    }
+
+    public void changeObject(Transform toActive)
+    {
+        toActive.transform.gameObject.SetActive(true);
+
+        transform.gameObject.SetActive(false);
+    }
+    // Start is called before the first frame update
+    void Start()
+    {
+
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+
+    }
+}
