@@ -10,7 +10,7 @@ Nothing in this repository is licensed for reuse unless its own license says so.
 | Mouse Memoirs | Astigmatic | SIL OFL 1.1 | OK to redistribute |
 | Liberation Sans | Google, Red Hat | SIL OFL 1.1 | OK to redistribute |
 | KG Corner of the Sky | Kimberly Geswein | All rights reserved | Licence for this use not confirmed |
-| Microsoft Uighur | Microsoft | Microsoft product EULA | Redistribution not permitted by this file's terms; to be replaced |
+| Noto Naskh Arabic | The Noto Project Authors | SIL OFL 1.1 | OK to redistribute |
 
 ## Code
 
